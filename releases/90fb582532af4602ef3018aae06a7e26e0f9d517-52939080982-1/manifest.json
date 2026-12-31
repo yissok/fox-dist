@@ -1,0 +1,26 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/fox-dist/releases/90fb582532af4602ef3018aae06a7e26e0f9d517-52939080982-1",
+  "app": "fox",
+  "global": "__sveltekit_o8n5oe",
+  "start": "_app/immutable/entry/start.aWsU_QYX.js",
+  "appEntry": "_app/immutable/entry/app.BkYh4a94.js",
+  "styles": [],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/fox-dist/releases/90fb582532af4602ef3018aae06a7e26e0f9d517-52939080982-1/_app/immutable/entry/start.aWsU_QYX.js",
+    "https://yissok.github.io/fox-dist/releases/90fb582532af4602ef3018aae06a7e26e0f9d517-52939080982-1/_app/immutable/chunks/BROl-AM_.js",
+    "https://yissok.github.io/fox-dist/releases/90fb582532af4602ef3018aae06a7e26e0f9d517-52939080982-1/_app/immutable/chunks/l1f5A4vs.js",
+    "https://yissok.github.io/fox-dist/releases/90fb582532af4602ef3018aae06a7e26e0f9d517-52939080982-1/_app/immutable/chunks/CjdpswP-.js",
+    "https://yissok.github.io/fox-dist/releases/90fb582532af4602ef3018aae06a7e26e0f9d517-52939080982-1/_app/immutable/entry/app.BkYh4a94.js",
+    "https://yissok.github.io/fox-dist/releases/90fb582532af4602ef3018aae06a7e26e0f9d517-52939080982-1/_app/immutable/chunks/CIUGzPCN.js",
+    "https://yissok.github.io/fox-dist/releases/90fb582532af4602ef3018aae06a7e26e0f9d517-52939080982-1/_app/immutable/chunks/BnXDMzER.js",
+    "https://yissok.github.io/fox-dist/releases/90fb582532af4602ef3018aae06a7e26e0f9d517-52939080982-1/_app/immutable/chunks/WNtMOfi1.js",
+    "https://yissok.github.io/fox-dist/releases/90fb582532af4602ef3018aae06a7e26e0f9d517-52939080982-1/_app/immutable/nodes/0.hBfOgrBX.js"
+  ],
+  "social": {
+    "title": "Fox",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
